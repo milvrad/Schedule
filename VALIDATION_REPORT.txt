@@ -1,0 +1,13 @@
+{
+  "launch_page": "index.html",
+  "html_file_count": 23,
+  "removed_obsolete_launch_files": [
+    "START_HERE.html",
+    "OPEN_ME_FIRST.html"
+  ],
+  "embedded_styles_checked": true,
+  "internal_html_links_checked": true,
+  "home_links_to_index_checked": true,
+  "async_language_checked": true,
+  "errors": []
+}
